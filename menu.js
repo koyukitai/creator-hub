@@ -11,6 +11,7 @@ const NAV_ITEMS=[
  ['提携イラストレーター','https://koyukitai.github.io/creator-hub/partners/','✧'],
  ['配布ツール一覧','https://koyukitai.github.io/creator-hub/tools/','▦'],
  ['FAギャラリー','https://koyukitai.github.io/creator-hub/fan-art/','▧'],
+ ['イラスト紹介','https://koyukitai.github.io/creator-hub/illustration/','✦'],
  ['FAガイドライン','https://koyukitai.github.io/creator-hub/fa-guidelines/','◇'],
  ['Discord FANサーバー','https://koyukitai.github.io/creator-hub/discord/','☏'],
  ['リンク','https://koyukitai.github.io/creator-hub/links/','↗']
