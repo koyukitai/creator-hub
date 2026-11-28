@@ -19,6 +19,11 @@ const NAV_ITEMS=[
 const css=`
 :root{--creator-hub-width:232px}
 #creator-hub-nav{position:fixed;inset:0 auto 0 0;width:var(--creator-hub-width);z-index:9990;box-sizing:border-box;padding:23px 14px;background:#B7A091;color:#30231e;border-right:1px solid #967e70;display:flex;flex-direction:column;gap:7px;font-family:system-ui,'Noto Sans JP',sans-serif;box-shadow:2px 0 16px #49362f12}
+#creator-hub-nav{overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-width:thin;scrollbar-color:#967e70 #B7A091}
+#creator-hub-nav>*{flex-shrink:0}
+#creator-hub-nav::-webkit-scrollbar{width:6px}
+#creator-hub-nav::-webkit-scrollbar-track{background:#B7A091}
+#creator-hub-nav::-webkit-scrollbar-thumb{background:#967e70;border-radius:8px}
 #creator-hub-nav .hub-brand{padding:8px 9px 18px;margin-bottom:7px;border-bottom:1px solid #967e70;font-size:17px;font-weight:750;color:#49362f}
 #creator-hub-nav a{display:flex;gap:11px;align-items:center;color:#49362f!important;text-decoration:none;padding:12px 13px;border-radius:10px;font-size:14px;font-weight:600;line-height:1.4}
 #creator-hub-nav a:hover,#creator-hub-nav a:focus-visible{background:#d2bfb1!important;color:#8f2424!important}
