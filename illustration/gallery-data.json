@@ -327,5 +327,22 @@
       "./images/illustration_0019_01.png",
       "./images/illustration_0019_02.png"
     ]
+  },
+  {
+    "title": "",
+    "category": "skeb",
+    "date": "",
+    "artist": "by4co",
+    "artistUrl": "",
+    "sourceUrl": "",
+    "note": "",
+    "cropX": 32,
+    "cropY": 50,
+    "cropZoom": 100,
+    "published": true,
+    "image": "./images/illustration_0020_01.png",
+    "images": [
+      "./images/illustration_0020_01.png"
+    ]
   }
 ]
